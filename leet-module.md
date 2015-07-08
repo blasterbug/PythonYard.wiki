@@ -30,7 +30,7 @@ Convert a char to a leet one.
 `char` the leet char matching with the plain one.
 
 #### `char leet2char( leet )`
-Convert a char to a leet one.
+Convert a leet to a char.
 
 ###### Parameters
 `leet` a leet char.
