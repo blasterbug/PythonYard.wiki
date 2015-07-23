@@ -26,6 +26,7 @@ Compute passwords strength. It's only a _toy_ program. More tests and some impro
 #### `input2json.py`
 
 Read data from standard input and store it to a JSON file. 
-The main goal is to provide a way to read huge file like dictionaries and store all the words into a JSON file to use it for passwords generation for instance.
+The main goal is to provide a way to read huge file like dictionaries and store all the words into a JSON file to use it for passwords generation for instance.  
+__Under heavy development.__
 
 More fun to come...
