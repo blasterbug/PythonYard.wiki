@@ -2,7 +2,7 @@ Welcome to the PythonYard wiki!
 
 ### List of items and purpose
 
-#### `password-generator.py`
+#### `pwdgenerator.py`
 
 Original design to be a passwords generator, it
 actually randomly choose two words (a descriptive and a noum), then it prints
@@ -19,7 +19,7 @@ Store words in two categories, descriptive ones and noums.
 Module to play with a sort of leet (1337) language. See
  [[leet module wiki page | leet-module]].
 
-#### `passwordmeter.py`
+#### `pwdmeter.py`
 
 Compute passwords strength. It's only a _toy_ program. More tests and some improvement have to be done to be truly safe.
 
