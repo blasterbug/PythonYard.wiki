@@ -17,7 +17,7 @@ Store words in two categories, descriptive ones and noums.
 #### `leet.py` 
 
 Module to play with a sort of leet (1337) language. See
- [[wiki page | leet-module]].
+ [[leet module wiki page | leet-module]].
 
 #### `passwordmeter.py`
 
