@@ -23,4 +23,9 @@ Module to play with a sort of leet (1337) language. See
 
 Compute passwords strength. It's only a _toy_ program. More tests and some improvement have to be done to be truly safe.
 
+#### `input2json.py`
+
+Read data from standard input and store it to a JSON file. 
+The main goal is to provide a way to read huge file like dictionaries and store all the words into a JSON file to use it for passwords generation for instance.
+
 More fun to come...
