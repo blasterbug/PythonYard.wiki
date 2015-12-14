@@ -1,6 +1,7 @@
 # leet  
 Transform plain text to a sort of leet
-Th table below is used to perform the translation
+Th table below is used to perform the translation  
+
 plain text | l33t
 -----------|------
     ' '    |  ''
@@ -13,7 +14,8 @@ plain text | l33t
     'o'    | '0' 
     's'    | '5'
     't'    | '7'
-    'z'    | '2'  
+    'z'    | '2'
+      
  - __Author__: Benjamin Sientzoff 
  - __Version__: 0.1b 
  - __License__: GNU GPL V2 
