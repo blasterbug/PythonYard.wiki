@@ -3,7 +3,7 @@ Transform plain text to a sort of leet
 Th table below is used to perform the translation  
 
 plain text | l33t
------------|------
+:---------:|:------:
     ' '    |  ''
     'a'    |  '4'
     'b'    |  '6'
